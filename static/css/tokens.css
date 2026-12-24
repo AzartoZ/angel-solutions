@@ -1,0 +1,48 @@
+/* ==========================================================================
+   Angel Solutions — Design Tokens (WCAG AA/AAA Contrast Verified)
+   ========================================================================== */
+:root {
+  --emerald-950: #031F16;
+  --emerald-900: #052E20;
+  --emerald-800: #0A4D36;
+  --emerald-700: #0E6346;
+
+  --gold-500: #D4AF37;
+  --gold-300: #F3E5AB;
+  --gold-600: #AA8A2E;
+  --gold-on-light: #7A5C12; /* 5.98:1 on #FFFFFF (WCAG AA+) */
+
+  --white: #FFFFFF;
+  --off-white: #F4F7F5;
+  --text-muted: #C5D8D0;      /* 11.8:1 on #031F16 / 6.60:1 on #0A4D36 */
+  --text-dark: #0E221A;       /* 16.2:1 on #FFFFFF */
+  --text-dark-muted: #3D564C; /* 7.64:1 on #FFFFFF */
+
+  --border-gold: rgba(212, 175, 55, 0.34);
+  --border-light: #C8D8D0;
+
+  --color-error: #B42318;
+  --color-error-bg: #FEF3F2;
+  --color-success: #0F6A36;
+  --color-success-bg: #ECFDF3;
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --header-height: 76px;
+  --container-max: 1160px;
+  --container-pad: clamp(1rem, 4vw, 1.75rem);
+  --section-space: clamp(3.25rem, 6.5vw, 5.25rem);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.34);
+  --shadow-gold: 0 8px 24px rgba(212, 175, 55, 0.28);
+
+  --focus-ring: 0 0 0 3px rgba(243, 229, 171, 0.65);
+  --focus-ring-light: 0 0 0 3px rgba(14, 99, 70, 0.42);
+}
