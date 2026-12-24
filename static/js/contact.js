@@ -105,6 +105,15 @@ export function initContactForm() {
     submitBtn.disabled = true;
     submitBtn.textContent = sr ? 'Slanje upita...' : 'Sending inquiry...';
 
+    if (window.location.hostname.endsWith('github.io')) {
+      form.reset();
+      const demoMsg = sr ? 'Demo prikaz (GitHub Pages): Forma je validirana. Za pun SQLite/email upis pokrenite FastAPI backend.' : 'Live Static Preview (GitHub Pages): Form validated cleanly. Run the FastAPI backend for full SQLite/email persistence.';
+      showStatus('success', demoMsg);
+      showToast(demoMsg);
+      submitBtn.disabled = false;
+      submitBtn.textContent = sr ? 'Pošalji upit' : 'Send Inquiry';
+      return;
+    }
     try {
       const resp = await fetch(`/api/inquiries?lang=${encodeURIComponent(lang)}`, {
         method: 'POST',

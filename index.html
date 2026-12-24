@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angel Solutions | Web Development &amp; Digital Agency</title>
+  <meta name="description" content="Angel Solutions builds fast, mobile-first custom websites, e-commerce stores, landing pages, and web apps in English &amp; Serbian. Reply within 24h." />
+  <link rel="canonical" href="https://angel-solutions.dev/" />
+  <link rel="icon" type="image/svg+xml" href="./static/favicon.svg" />
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Angel Solutions" />
+  <meta property="og:title" content="Angel Solutions | Web Development &amp; Digital Agency" />
+  <meta property="og:description" content="Bespoke business websites, e-commerce stores, landing pages, and custom web apps tailored to your brand. Bilingual EN | SR." />
+  <meta property="og:url" content="https://angel-solutions.dev/" />
+  <meta property="og:image" content="https://angel-solutions.dev/static/media/og-image.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Angel Solutions | Web Development &amp; Digital Agency" />
+  <meta name="twitter:description" content="Fast, mobile-first custom websites, online stores, and web apps tailored to your brand." />
+  <meta name="twitter:image" content="https://angel-solutions.dev/static/media/og-image.webp" />
+
+  <!-- Google Fonts with latin-ext support for Serbian diacritics -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./static/css/tokens.css" />
+  <link rel="stylesheet" href="./static/css/styles.css" />
+
+  <!-- Schema.org ProfessionalService + FAQPage JSON-LD (Verified Facts Only) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://angel-solutions.dev/#organization",
+        "name": "Angel Solutions",
+        "url": "https://angel-solutions.dev/",
+        "email": "mark@angel-solutions.dev",
+        "image": "https://angel-solutions.dev/static/media/og-image.webp",
+        "areaServed": "Worldwide",
+        "availableLanguage": ["en", "sr"],
+        "description": "Web design and development agency building custom business websites, e-commerce stores, high-converting landing pages, and web applications."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://angel-solutions.dev/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does it take to build a website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A standard business or landing page takes 1–2 weeks. E-commerce stores and custom web applications usually take 3–6 weeks depending on features."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my site look great on mobile phones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you make my website bilingual?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely — we can add instant language switching (e.g. EN | SR) so you can serve both local and international clients."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you provide redesigns and ongoing maintenance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We modernize existing sites, improve loading speed, fix issues, and provide continuous support and SEO optimization."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a href="#main-content" class="skip-link" data-en="Skip to main content" data-sr="Preskočite na glavni sadržaj">Skip to main content</a>
+
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <canvas id="matrix-left" class="matrix-canvas matrix-left" aria-hidden="true"></canvas>
+  <canvas id="matrix-right" class="matrix-canvas matrix-right" aria-hidden="true"></canvas>
+
+  <!-- FIXED HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="Angel Solutions Home">
+        <svg width="44" height="44" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="asGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f3e5ab" />
+              <stop offset="50%" stop-color="#d4af37" />
+              <stop offset="100%" stop-color="#aa8a2e" />
+            </linearGradient>
+            <radialGradient id="asEmerald" cx="50%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#0a4d36" />
+              <stop offset="100%" stop-color="#031f16" />
+            </radialGradient>
+          </defs>
+          <circle cx="50" cy="50" r="47" fill="url(#asEmerald)" stroke="url(#asGold)" stroke-width="3.2" />
+          <circle cx="50" cy="50" r="40" fill="none" stroke="url(#asGold)" stroke-width="1.6" stroke-opacity="0.9" />
+          <path d="M38 69 L24 49 L35 16" stroke="url(#asGold)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M62 69 L76 49 L65 16" stroke="url(#asGold)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M38 68 L25.5 49 L35.5 18" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85" />
+          <path d="M62 68 L74.5 49 L64.5 18" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.85" />
+          <path d="M30 84 L50 42 L70 84" stroke="url(#asGold)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M31.5 83 L50 44 L68.5 83" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Angel <span>Solutions</span></span>
+          <span class="brand-sub" data-en="Web Agency" data-sr="Web Agencija">Web Agency</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" data-en="About" data-sr="O nama">About</a></li>
+          <li><a href="#services" data-en="Services" data-sr="Usluge">Services</a></li>
+          <li><a href="#portfolio" data-en="Portfolio" data-sr="Portfolio">Portfolio</a></li>
+          <li><a href="#process" data-en="Process" data-sr="Proces">Process</a></li>
+          <li><a href="#faq" data-en="FAQ" data-sr="Pitanja">FAQ</a></li>
+          <li><a href="#contact" data-en="Contact" data-sr="Kontakt">Contact</a></li>
+        </ul>
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="sr" aria-pressed="false">SR</button>
+        </div>
+      </nav>
+
+      <div class="mobile-controls">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher Mobile">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="sr" aria-pressed="false">SR</button>
+        </div>
+        <button type="button" id="hamburger-btn" class="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <a href="#about" data-en="About" data-sr="O nama">About</a>
+    <a href="#services" data-en="Services" data-sr="Usluge">Services</a>
+    <a href="#portfolio" data-en="Portfolio" data-sr="Portfolio">Portfolio</a>
+    <a href="#process" data-en="Process" data-sr="Proces">Process</a>
+    <a href="#faq" data-en="FAQ" data-sr="Pitanja">FAQ</a>
+    <a href="#contact" data-en="Contact" data-sr="Kontakt">Contact</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="main-wrapper">
+
+    <!-- HERO (Immediately visible, never opacity: 0) -->
+    <section id="home" class="hero">
+      <div class="hero-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-en="Global Web Development &amp; Design" data-sr="Izrada modernih sajtova po meri">Global Web Development &amp; Design</span>
+      </div>
+      <h1 data-en-html="We Craft Websites That Turn <span class='text-gold-gradient'>Visitors Into Clients</span>" data-sr-html="Pravimo sajtove koji pretvaraju <span class='text-gold-gradient'>posetioce u klijente</span>">
+        We Craft Websites That Turn <span class="text-gold-gradient">Visitors Into Clients</span>
+      </h1>
+      <p class="hero-copy" data-en="From sleek business websites and luxury portfolios to e-commerce stores and custom web apps — Angel Solutions builds fast, responsive digital experiences tailored to your brand." data-sr="Od elegantnih poslovnih sajtova i portfolija do web prodavnica i aplikacija po meri — Angel Solutions izrađuje brza i responzivna digitalna rešenja prilagođena vašem brendu.">
+        From sleek business websites and luxury portfolios to e-commerce stores and custom web apps — Angel Solutions builds fast, responsive digital experiences tailored to your brand.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-gold" data-en="Start a Project" data-sr="Započni projekat">Start a Project</a>
+        <a href="#portfolio" class="btn btn-outline" data-en="View Portfolio" data-sr="Pogledaj portfolio">View Portfolio</a>
+      </div>
+
+      <div class="trust-bar reveal">
+        <div class="trust-card">
+          <div class="trust-value"><span class="counter" data-target="40" data-suffix="+" data-decimals="0">40+</span></div>
+          <div class="trust-label" data-en="Sites Launched" data-sr="Lansiranih sajtova">Sites Launched</div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-value"><span class="counter" data-target="100" data-suffix="%" data-decimals="0">100%</span></div>
+          <div class="trust-label" data-en="Mobile Responsive" data-sr="Prilagođeno mobilnim">Mobile Responsive</div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-value"><span class="counter" data-target="24" data-suffix="h" data-decimals="0">24h</span></div>
+          <div class="trust-label" data-en="Response Time" data-sr="Vreme odgovora">Response Time</div>
+        </div>
+        <div class="trust-card">
+          <div class="trust-value"><span class="counter" data-target="5.0" data-suffix="" data-decimals="1">5.0</span></div>
+          <div class="trust-label" data-en="Client Rating" data-sr="Ocena klijenata">Client Rating</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT (CRISP WHITE EDITORIAL CARD) -->
+    <section id="about" class="reveal">
+      <div class="surface-white">
+        <span class="eyebrow" data-en="About Angel Solutions" data-sr="O agenciji Angel Solutions">About Angel Solutions</span>
+        <h2 class="section-title" data-en="Custom websites built for any industry" data-sr="Sajtovi po meri za bilo koju delatnost">Custom websites built for any industry</h2>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-en="Angel Solutions is a modern web design and development agency dedicated to building any type of custom website your business needs — from polished presentation sites and creative portfolios to full-featured online stores and custom web applications." data-sr="Angel Solutions je moderna agencija za web dizajn i razvoj posvećena izradi bilo koje vrste sajta — od prezentacionih stranica i kreativnih portfolija do naprednih online prodavnica i web aplikacija po meri.">
+              Angel Solutions is a modern web design and development agency dedicated to building any type of custom website your business needs — from polished presentation sites and creative portfolios to full-featured online stores and custom web applications.
+            </p>
+            <p data-en="Every project is engineered with clean code, strong visual identity, SEO-ready structure, and seamless performance across mobile phones, tablets, and desktops." data-sr="Svaki projekat gradimo čistim kodom, jasnim vizuelnim identitetom, SEO strukturom i besprekornim performansama na telefonima, tabletima i računarima.">
+              Every project is engineered with clean code, strong visual identity, SEO-ready structure, and seamless performance across mobile phones, tablets, and desktops.
+            </p>
+          </div>
+          <div class="pillars-box">
+            <h3 data-en="Why Choose Us" data-sr="Zašto izabrati nas">Why Choose Us</h3>
+            <div class="pillar-item">
+              <span class="pillar-check" aria-hidden="true">✓</span>
+              <span data-en="Unique design matched to your brand identity" data-sr="Jedinstven dizajn prilagođen vašem brendu">Unique design matched to your brand identity</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-check" aria-hidden="true">✓</span>
+              <span data-en="Fast, secure &amp; SEO-friendly architecture" data-sr="Brza, sigurna i SEO optimizovana struktura">Fast, secure &amp; SEO-friendly architecture</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-check" aria-hidden="true">✓</span>
+              <span data-en="Bilingual &amp; international-ready websites" data-sr="Dvojezični sajtovi spremni za strano tržište">Bilingual &amp; international-ready websites</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-check" aria-hidden="true">✓</span>
+              <span data-en="Clear communication &amp; reliable deadlines" data-sr="Jasna komunikacija i poštovanje rokova">Clear communication &amp; reliable deadlines</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES (3x2 GRID) -->
+    <section id="services" class="reveal">
+      <div class="section-header-center">
+        <span class="eyebrow" data-en="Services" data-sr="Usluge">Services</span>
+        <h2 class="section-title" data-en="What We Build" data-sr="Šta izrađujemo">What We Build</h2>
+        <p class="section-subtitle" data-en="End-to-end web development services designed to help businesses stand out and grow online." data-sr="Kompletna izrada sajtova sa ciljem da vaš biznis izgleda profesionalno i privuče klijente.">
+          End-to-end web development services designed to help businesses stand out and grow online.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          </div>
+          <h3 data-en="Custom Websites" data-sr="Sajtovi po meri">Custom Websites</h3>
+          <p data-en="Bespoke sites crafted from scratch for performance, clean branding, and scalability." data-sr="Unikatni sajtovi pisani od nule za maksimalnu brzinu, stil i pouzdanost.">Bespoke sites crafted from scratch for performance, clean branding, and scalability.</p>
+          <a href="#contact" class="service-cta-link" data-select-project="custom" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+          </div>
+          <h3 data-en="E-Commerce" data-sr="Web prodavnice">E-Commerce</h3>
+          <p data-en="Smooth online shops with product catalogs, carts, payments, and order management." data-sr="Pregledne online prodavnice sa katalogom, korpom, plaćanjem i narudžbinama.">Smooth online shops with product catalogs, carts, payments, and order management.</p>
+          <a href="#contact" class="service-cta-link" data-select-project="shop" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+          </div>
+          <h3 data-en="Landing Pages" data-sr="Landing stranice">Landing Pages</h3>
+          <p data-en="High-converting single-page sites built to capture leads and promote your offers." data-sr="Fokusirane stranice dizajnirane da privuku upite i predstave vašu ponudu.">High-converting single-page sites built to capture leads and promote your offers.</p>
+          <a href="#contact" class="service-cta-link" data-select-project="landing" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          </div>
+          <h3 data-en="Web Apps" data-sr="Web aplikacije">Web Apps</h3>
+          <p data-en="Interactive dashboards, booking systems, and tailored tools built for your workflow." data-sr="Interaktivni paneli, sistemi za zakazivanje i alati prilagođeni vašem poslovanju.">Interactive dashboards, booking systems, and tailored tools built for your workflow.</p>
+          <a href="#contact" class="service-cta-link" data-select-project="app" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          </div>
+          <h3 data-en="Redesign &amp; Speed" data-sr="Redizajn i brzina">Redesign &amp; Speed</h3>
+          <p data-en="Modernize older websites with fresh UI, faster loading, and flawless mobile layouts." data-sr="Osvežavamo starije sajtove modernim izgledom, većom brzinom i mobilnim prikazom.">Modernize older websites with fresh UI, faster loading, and flawless mobile layouts.</p>
+          <a href="#contact" class="service-cta-link" data-select-project="redesign" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 data-en="Maintenance &amp; SEO" data-sr="Održavanje i SEO">Maintenance &amp; SEO</h3>
+          <p data-en="Security updates, technical SEO, backups, and ongoing technical support." data-sr="Sigurnosna ažuriranja, tehnički SEO, bekapi i stalna tehnička podrška.">Security updates, technical SEO, backups, and ongoing technical support.</p>
+          <a href="#contact" class="service-cta-link" data-select-project="maintenance" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO (3 INTERACTIVE LIVE DEMOS) -->
+    <section id="portfolio" class="reveal">
+      <div class="portfolio-header">
+        <div>
+          <span class="eyebrow" data-en="Portfolio" data-sr="Portfolio">Portfolio</span>
+          <h2 class="section-title" data-en="Interactive Live Demos" data-sr="Interaktivni demo sajtovi">Interactive Live Demos</h2>
+        </div>
+        <a href="#contact" class="portfolio-link" data-en="Request your custom site →" data-sr="Zatražite svoj sajt po meri →">Request your custom site →</a>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card">
+          <div class="thumb thumb-wood" aria-hidden="true">
+            <div class="thumb-top">
+              <span style="font-family: var(--font-display); font-style: italic; color: #f7f1e3; font-size: 0.95rem;" data-en="Oak &amp; Form" data-sr="Hrast &amp; Forma">Oak &amp; Form</span>
+              <span class="thumb-badge" style="background: rgba(247,241,227,0.16); color: #f7f1e3; border: 1px solid rgba(247,241,227,0.35);" data-en="Artisan" data-sr="Zanat">Artisan</span>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;">
+              <div style="height: 36px; border-radius: 6px; background: rgba(247,241,227,0.14); border: 1px solid rgba(247,241,227,0.28);"></div>
+              <div style="height: 36px; border-radius: 6px; background: rgba(247,241,227,0.24); border: 1px solid rgba(247,241,227,0.28);"></div>
+              <div style="height: 36px; border-radius: 6px; background: rgba(247,241,227,0.14); border: 1px solid rgba(247,241,227,0.28);"></div>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <div class="tags-row">
+              <span class="tag-gold" data-en="Woodworking" data-sr="Stolarija">Woodworking</span>
+              <span class="tag-soft" data-en="Carpentry" data-sr="Nameštaj">Carpentry</span>
+            </div>
+            <h3 data-en="Oak &amp; Form Carpentry" data-sr="Hrast &amp; Forma Stolarija">Oak &amp; Form Carpentry</h3>
+            <p data-en="Warm walnut &amp; cream showcase for custom solid wood tables, sideboards, and libraries." data-sr="Topao rustičan sajt za ručno rađene stolove, komode i biblioteke od punog drveta.">Warm walnut &amp; cream showcase for custom solid wood tables, sideboards, and libraries.</p>
+            <button type="button" class="btn-preview" data-open-demo="wood" data-en="Live Preview ↗" data-sr="Pogledaj sajt ↗">Live Preview ↗</button>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <div class="thumb thumb-nails" aria-hidden="true">
+            <div class="thumb-top">
+              <span style="font-family: var(--font-display); font-style: italic; color: #2b1d20; font-weight: 700; font-size: 0.95rem;">Luxe Nails</span>
+              <span class="thumb-badge" style="background: rgba(255,255,255,0.86); color: #7D3C47;" data-en="Glamour" data-sr="Glamur">Glamour</span>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+              <div style="height: 44px; border-radius: 8px; background: rgba(255,255,255,0.72); border: 1px solid rgba(183,110,121,0.35);"></div>
+              <div style="height: 44px; border-radius: 8px; background: rgba(255,255,255,0.52); border: 1px solid rgba(183,110,121,0.35);"></div>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <div class="tags-row">
+              <span class="tag-gold" data-en="Beauty" data-sr="Lepota">Beauty</span>
+              <span class="tag-soft" data-en="Nail Studio" data-sr="Salon za nokte">Nail Studio</span>
+            </div>
+            <h3 data-en="Luxe Nails Studio" data-sr="Luxe Nails Studio">Luxe Nails Studio</h3>
+            <p data-en="Chic blush pink &amp; rose gold beauty website featuring gallery, hygiene standards, and booking." data-sr="Glamurozan sajt u blush pink i rose gold tonovima sa galerijom, cenovnikom i zakazivanjem.">Chic blush pink &amp; rose gold beauty website featuring gallery, hygiene standards, and booking.</p>
+            <button type="button" class="btn-preview" data-open-demo="nails" data-en="Live Preview ↗" data-sr="Pogledaj sajt ↗">Live Preview ↗</button>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <div class="thumb thumb-cafe" aria-hidden="true">
+            <div class="thumb-top">
+              <span style="font-family: var(--font-mono); font-weight: 700; color: #00f0ff; font-size: 0.9rem;">PIXELHUB</span>
+              <span class="thumb-badge" style="background: rgba(0,240,255,0.14); color: #4ade80; border: 1px solid rgba(74,222,128,0.4);">● LIVE</span>
+            </div>
+            <div style="height: 44px; border-radius: 8px; background: rgba(18,26,51,0.92); border: 1px solid rgba(0,240,255,0.4); display: flex; align-items: center; padding: 0 12px; gap: 10px;">
+              <div style="width: 24px; height: 24px; border-radius: 5px; background: rgba(157,78,221,0.3); border: 1px solid #9d4edd;"></div>
+              <div style="flex: 1; display: flex; flex-direction: column; gap: 5px;">
+                <div style="height: 5px; width: 72%; border-radius: 3px; background: rgba(0,240,255,0.5);"></div>
+                <div style="height: 5px; width: 45%; border-radius: 3px; background: rgba(157,78,221,0.6);"></div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <div class="tags-row">
+              <span class="tag-gold" data-en="Gaming Cafe" data-sr="Internet kafić">Gaming Cafe</span>
+              <span class="tag-soft" data-en="Neon Lounge" data-sr="Gaming lounge">Neon Lounge</span>
+            </div>
+            <h3 data-en="PixelHub Cafe" data-sr="PixelHub Cafe">PixelHub Cafe</h3>
+            <p data-en="Animated cyber arena with RGB glow, hardware specs, live 6-PC booking grid, and contact info." data-sr="Animirana gaming arena sa RGB efektima, hardverom, statusom 6 računara i kontakt podacima.">Animated cyber arena with RGB glow, hardware specs, live 6-PC booking grid, and contact info.</p>
+            <button type="button" class="btn-preview" data-open-demo="cafe" data-en="Live Preview ↗" data-sr="Pogledaj sajt ↗">Live Preview ↗</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESS (4 STEPS) -->
+    <section id="process" class="reveal">
+      <div class="section-header-center">
+        <span class="eyebrow" data-en="Process" data-sr="Proces rada">Process</span>
+        <h2 class="section-title" data-en="How We Work" data-sr="Kako radimo">How We Work</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-card">
+          <span class="step-num">01</span>
+          <h3 data-en="Discovery" data-sr="Dogovor">Discovery</h3>
+          <p data-en="We discuss your goals, style, content, and target audience." data-sr="Definišemo ciljeve, stil, sadržaj i vašu ciljnu publiku.">We discuss your goals, style, content, and target audience.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">02</span>
+          <h3 data-en="Design" data-sr="Dizajn">Design</h3>
+          <p data-en="We craft a clean, modern layout matched to your brand." data-sr="Pravimo moderan raspored prilagođen vašem brendu.">We craft a clean, modern layout matched to your brand.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">03</span>
+          <h3 data-en="Build" data-sr="Izrada">Build</h3>
+          <p data-en="We write fast, responsive code tested on every device." data-sr="Pišemo brz i responzivan kod testiran na svim uređajima.">We write fast, responsive code tested on every device.</p>
+        </div>
+        <div class="process-card">
+          <span class="step-num">04</span>
+          <h3 data-en="Launch" data-sr="Lansiranje">Launch</h3>
+          <p data-en="We publish your website smoothly and stay for support." data-sr="Puštamo sajt uživo i ostajemo vaša tehnička podrška.">We publish your website smoothly and stay for support.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION (Accessible ARIA) -->
+    <section id="faq" class="reveal">
+      <div class="section-header-center">
+        <span class="eyebrow" data-en="FAQ" data-sr="Česta pitanja">FAQ</span>
+        <h2 class="section-title" data-en="Frequently Asked Questions" data-sr="Najčešća pitanja">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
+            <span data-en="How long does it take to build a website?" data-sr="Koliko traje izrada sajta?">How long does it take to build a website?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-content" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+            <p data-en="A standard business or landing page takes 1–2 weeks. E-commerce stores and custom web applications usually take 3–6 weeks depending on features." data-sr="Standardni poslovni ili prezentacioni sajt traje 1–2 nedelje. Web prodavnice i napredne aplikacije obično traju 3–6 nedelja.">A standard business or landing page takes 1–2 weeks. E-commerce stores and custom web applications usually take 3–6 weeks depending on features.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
+            <span data-en="Will my site look great on mobile phones?" data-sr="Da li će sajt lepo raditi na mobilnim telefonima?">Will my site look great on mobile phones?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-content" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+            <p data-en="Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors." data-sr="Da. Svaki sajt pravimo mobile-first i detaljno ga testiramo na telefonima, tabletima i računarima.">Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
+            <span data-en="Can you make my website bilingual?" data-sr="Može li sajt da bude na više jezika?">Can you make my website bilingual?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-content" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+            <p data-en="Absolutely — just like this page, we can add instant language switching (e.g. EN | SR) so you can serve both local and international clients." data-sr="Naravno — baš kao i ovaj sajt, možemo ubaciti EN | SR prekidač za domaće i strane klijente.">Absolutely — just like this page, we can add instant language switching (e.g. EN | SR) so you can serve both local and international clients.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
+            <span data-en="Do you provide redesigns and ongoing maintenance?" data-sr="Da li radite redizajn i održavanje?">Do you provide redesigns and ongoing maintenance?</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="faq-content" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+            <p data-en="Yes. We modernize existing sites, improve loading speed, fix issues, and provide continuous support and SEO optimization." data-sr="Da. Modernizujemo postojeće sajtove, ubrzavamo učitavanje, rešavamo probleme i nudimo SEO podršku.">Yes. We modernize existing sites, improve loading speed, fix issues, and provide continuous support and SEO optimization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT (REAL BACKEND-CONNECTED FORM + CLICKABLE MAILTO) -->
+    <section id="contact" class="reveal">
+      <div class="surface-white contact-grid">
+        <div>
+          <span class="eyebrow" data-en="Contact" data-sr="Kontakt">Contact</span>
+          <h2 class="section-title" data-en="Ready to start your project?" data-sr="Spremni za vaš novi sajt?">Ready to start your project?</h2>
+          <p class="contact-lead" data-en="Send us a short description of the website you need and we will reply within 24 hours." data-sr="Pošaljite nam kratak opis ideje i odgovorićemo vam u roku od 24 sata.">
+            Send us a short description of the website you need and we will reply within 24 hours.
+          </p>
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <small data-en="Email" data-sr="Email">Email</small>
+              <a href="mailto:mark@angel-solutions.dev" class="contact-mailto">mark@angel-solutions.dev</a>
+            </div>
+            <div class="contact-info-item">
+              <small data-en="Availability" data-sr="Dostupnost">Availability</small>
+              <span data-en="Worldwide &amp; Remote" data-sr="Ceo svet (Remote)">Worldwide &amp; Remote</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="hp-field" aria-hidden="true">
+            <label for="c-website">Website</label>
+            <input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c-name" data-en="Name *" data-sr="Ime i prezime *">Name *</label>
+              <input id="c-name" name="name" type="text" class="form-control" required autocomplete="name" maxlength="120" placeholder="John Doe" data-en-ph="John Doe" data-sr-ph="Vaše ime" aria-describedby="err-name" />
+              <span id="err-name" class="field-error" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="c-email" data-en="Email *" data-sr="Email adresa *">Email *</label>
+              <input id="c-email" name="email" type="email" class="form-control" required autocomplete="email" maxlength="254" placeholder="you@email.com" data-en-ph="you@email.com" data-sr-ph="vas@email.com" aria-describedby="err-email" />
+              <span id="err-email" class="field-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="c-type" data-en="Project Type" data-sr="Vrsta sajta">Project Type</label>
+            <select id="c-type" name="project_type" class="form-control" aria-describedby="err-type">
+              <option value="custom" data-en="Custom Website / Portfolio" data-sr="Sajt po meri / Portfolio">Custom Website / Portfolio</option>
+              <option value="shop" data-en="E-Commerce Store" data-sr="Web prodavnica">E-Commerce Store</option>
+              <option value="landing" data-en="Landing Page" data-sr="Landing stranica">Landing Page</option>
+              <option value="app" data-en="Custom Web App" data-sr="Web aplikacija po meri">Custom Web App</option>
+              <option value="redesign" data-en="Redesign &amp; Speed Optimization" data-sr="Redizajn i ubrzanje postojećeg sajta">Redesign &amp; Speed Optimization</option>
+              <option value="maintenance" data-en="Maintenance &amp; Technical SEO" data-sr="Održavanje i tehnički SEO">Maintenance &amp; Technical SEO</option>
+            </select>
+            <span id="err-type" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="c-msg" data-en="Message *" data-sr="Poruka *">Message *</label>
+            <textarea id="c-msg" name="message" class="form-control" required maxlength="3000" placeholder="Tell us about your website idea..." data-en-ph="Tell us about your website idea..." data-sr-ph="Opišite ukratko kakav sajt želite..." aria-describedby="err-message"></textarea>
+            <span id="err-message" class="field-error" aria-live="polite"></span>
+          </div>
+
+          <div class="consent-row">
+            <input id="c-consent" name="consent" type="checkbox" required aria-describedby="err-consent" />
+            <label for="c-consent" data-en-html="I agree to the processing of my inquiry in accordance with the <a href='/privacy'>Privacy Policy</a>." data-sr-html="Saglasan/na sam sa obradom podataka iz upita u skladu sa <a href='/politika-privatnosti'>Politikom privatnosti</a>.">
+              I agree to the processing of my inquiry in accordance with the <a href="./privacy.html">Privacy Policy</a>.
+            </label>
+          </div>
+          <span id="err-consent" class="field-error" aria-live="polite"></span>
+
+          <button id="c-submit" type="submit" class="btn btn-gold" style="width: 100%;" data-en="Send Inquiry" data-sr="Pošalji upit">Send Inquiry</button>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="50" cy="50" r="47" fill="#052e20" stroke="#d4af37" stroke-width="3.2" />
+          <circle cx="50" cy="50" r="40" fill="none" stroke="#d4af37" stroke-width="1.6" stroke-opacity="0.9" />
+          <path d="M38 69 L24 49 L35 16" stroke="#d4af37" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M62 69 L76 49 L65 16" stroke="#d4af37" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M30 84 L50 42 L70 84" stroke="#d4af37" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span style="font-weight: 700; color: var(--white);">Angel <span style="color: var(--gold-500);">Solutions</span></span>
+      </div>
+
+      <div>
+        &copy; <span data-current-year>2026</span> Angel Solutions.
+        <span data-en="All rights reserved." data-sr="Sva prava zadržana.">All rights reserved.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about" data-en="About" data-sr="O nama">About</a>
+        <a href="#services" data-en="Services" data-sr="Usluge">Services</a>
+        <a href="#portfolio" data-en="Portfolio" data-sr="Portfolio">Portfolio</a>
+        <a href="#contact" data-en="Contact" data-sr="Kontakt">Contact</a>
+        <a href="./privacy.html" data-en="Privacy Policy" data-sr="Politika privatnosti">Privacy Policy</a>
+        <a href="mailto:mark@angel-solutions.dev">mark@angel-solutions.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- FULL-SCREEN INTERACTIVE DEMO PREVIEW MODAL -->
+  <div id="demo-modal" class="demo-modal" role="dialog" aria-modal="true" aria-label="Interactive Portfolio Website Demo">
+    <div class="demo-bar">
+      <button type="button" id="demo-back-btn" class="demo-back-btn">
+        <span aria-hidden="true">&larr;</span>
+        <span data-en="Back to Angel Solutions" data-sr="Nazad na Angel Solutions">Back to Angel Solutions</span>
+      </button>
+      <div id="demo-url" class="demo-url">preview.angel-solutions.dev</div>
+      <div class="demo-bar-actions">
+        <button type="button" id="demo-order-btn" class="demo-order-btn">
+          <span data-en="Request Similar Site" data-sr="Zatraži sličan sajt">Request Similar Site</span>
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+        <button type="button" id="demo-close-x" class="demo-close-x" aria-label="Close Preview">&times;</button>
+      </div>
+    </div>
+    <div id="demo-body" class="demo-body"></div>
+  </div>
+
+  <script type="module" src="./static/js/main.js"></script>
+</body>
+</html>
