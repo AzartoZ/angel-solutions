@@ -23,6 +23,7 @@ from app.security import (
     BodySizeLimitMiddleware,
     SecurityHeadersMiddleware,
     SlidingWindowRateLimiter,
+    apply_security_headers,
     get_client_ip,
     verify_admin_token,
 )
@@ -146,13 +147,19 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @application.exception_handler(Exception)
     async def unhandled_exception_handler(_request: Request, exc: Exception) -> JSONResponse:
         logger.exception("Unhandled server exception: %s", type(exc).__name__)
-        return JSONResponse(
+        resp = JSONResponse(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             content={
                 "ok": False,
                 "error": "server_error",
                 "message": "An unexpected error occurred. Please email mark@angel-solutions.dev directly.",
             },
+        )
+        return apply_security_headers(
+            resp,
+            is_production=cfg.is_production,
+            is_https=cfg.is_production,
+            no_store=True,
         )
 
     _register_static_mimetypes()
@@ -176,6 +183,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @application.get("/robots.txt", include_in_schema=False)
     async def serve_robots():
         return _serve_static_file(cfg.static_dir, "robots.txt", "text/plain; charset=utf-8")
+
+    @application.get("/llms.txt", include_in_schema=False)
+    async def serve_llms():
+        return _serve_static_file(cfg.static_dir, "llms.txt", "text/plain; charset=utf-8")
 
     @application.get("/sitemap.xml", include_in_schema=False)
     async def serve_sitemap():

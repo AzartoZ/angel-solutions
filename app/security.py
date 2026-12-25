@@ -207,6 +207,31 @@ class BodySizeLimitMiddleware:
         await response(scope, receive, send)
 
 
+def apply_security_headers(
+    response: Response,
+    *,
+    is_production: bool = False,
+    is_https: bool = False,
+    no_store: bool = False,
+) -> Response:
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    response.headers["X-Frame-Options"] = "SAMEORIGIN"
+    response.headers["Cross-Origin-Opener-Policy"] = "same-origin"
+    response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
+    response.headers["Content-Security-Policy"] = CONTENT_SECURITY_POLICY
+
+    if is_production or is_https:
+        response.headers["Strict-Transport-Security"] = (
+            "max-age=31536000; includeSubDomains"
+        )
+
+    if no_store:
+        response.headers["Cache-Control"] = "no-store"
+
+    return response
+
+
 class SecurityHeadersMiddleware(BaseHTTPMiddleware):
     def __init__(
         self,
@@ -222,24 +247,16 @@ class SecurityHeadersMiddleware(BaseHTTPMiddleware):
     async def dispatch(self, request: Request, call_next: Callable) -> Response:
         response: Response = await call_next(request)
 
-        response.headers["X-Content-Type-Options"] = "nosniff"
-        response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
-        response.headers["X-Frame-Options"] = "SAMEORIGIN"
-        response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
-        response.headers["Content-Security-Policy"] = CONTENT_SECURITY_POLICY
-
         forwarded_proto = (
             request.headers.get("x-forwarded-proto", "").lower()
             if self.trust_proxy_headers
             else ""
         )
         is_https = request.url.scheme == "https" or forwarded_proto == "https"
-        if self.is_production or is_https:
-            response.headers["Strict-Transport-Security"] = (
-                "max-age=31536000; includeSubDomains"
-            )
-
-        if request.url.path.startswith("/api/admin"):
-            response.headers["Cache-Control"] = "no-store"
-
-        return response
+        no_store = request.url.path.startswith("/api/admin") or request.url.path == "/api/health"
+        return apply_security_headers(
+            response,
+            is_production=self.is_production,
+            is_https=is_https,
+            no_store=no_store,
+        )

@@ -89,6 +89,8 @@ def test_health_and_strict_security_headers(client: TestClient) -> None:
     assert resp.headers["x-content-type-options"] == "nosniff"
     assert resp.headers["referrer-policy"] == "strict-origin-when-cross-origin"
     assert resp.headers["x-frame-options"] == "SAMEORIGIN"
+    assert resp.headers["cross-origin-opener-policy"] == "same-origin"
+    assert resp.headers["cache-control"] == "no-store"
     csp = resp.headers["content-security-policy"]
     assert "script-src 'self'" in csp
     assert "'unsafe-inline'" not in csp.split("script-src")[1].split(";")[0]
@@ -109,7 +111,11 @@ def test_agency_verified_data(client: TestClient) -> None:
     data = resp.json()
     assert data["email"] == "mark@angel-solutions.dev"
     assert len(data["services"]) == 6
-    assert len(data["portfolio_demos"]) == 3
+    assert len(data["packages"]) == 3
+    assert len(data["portfolio"]) == 3
+    live_urls = [p["url"] for p in data["portfolio"] if p["url"]]
+    assert "https://azartoz.github.io/valkyr-gt-01/" in live_urls
+    assert "https://azartoz.github.io/soko-r01/" in live_urls
 
 
 def test_create_inquiry_persists_sqlite_and_escapes_xss_in_outbox(
@@ -198,9 +204,14 @@ def test_oversized_body_rejected_with_413(tmp_path: Path) -> None:
 
 
 def test_static_pages_and_mime_types(client: TestClient) -> None:
-    for route in ["/", "/privacy", "/politika-privatnosti", "/robots.txt", "/sitemap.xml"]:
+    for route in ["/", "/privacy", "/politika-privatnosti", "/robots.txt", "/sitemap.xml", "/llms.txt"]:
         r = client.get(route)
         assert r.status_code == 200, f"Route {route} returned {r.status_code}"
+
+    llms = client.get("/llms.txt")
+    assert "Angel Solutions" in llms.text
+    assert "https://azartoz.github.io/valkyr-gt-01/" in llms.text
+    assert "https://azartoz.github.io/soko-r01/" in llms.text
 
     og = client.get("/static/media/og-image.webp")
     assert og.status_code == 200
@@ -209,3 +220,19 @@ def test_static_pages_and_mime_types(client: TestClient) -> None:
     fav = client.get("/static/favicon.svg")
     assert fav.status_code == 200
     assert fav.headers["content-type"].startswith("image/svg+xml")
+
+
+def test_unhandled_500_preserves_security_headers(tmp_path: Path) -> None:
+    app = create_app(_make_settings(tmp_path, app_env="production"))
+
+    @app.get("/api/_test_boom")
+    async def _boom():
+        raise RuntimeError("simulated internal failure")
+
+    with TestClient(app, raise_server_exceptions=False) as err_client:
+        resp = err_client.get("/api/_test_boom")
+        assert resp.status_code == 500
+        assert "traceback" not in resp.text.lower()
+        assert resp.headers["x-frame-options"] == "SAMEORIGIN"
+        assert resp.headers["x-content-type-options"] == "nosniff"
+        assert "script-src 'self'" in resp.headers["content-security-policy"]
