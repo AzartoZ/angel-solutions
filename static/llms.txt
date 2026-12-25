@@ -9,18 +9,19 @@
 - Full-Stack Web Applications (Python FastAPI, SQLite/PostgreSQL, hardened security headers, spam-protected inquiry & booking APIs)
 - Bilingual Websites (EN | SR instant language switching)
 
-## Transparent Starting Packages
-- **Starter (from EUR 300):** Fast, mobile-first one-page website for local small businesses — clear call-to-action, clickable phone/map, contact form, SSL setup, 5-7 days turnaround.
-- **Business (from EUR 650 — Recommended):** Multi-page business website built to drive calls and inquiries — structured services/pricing, local SEO & Schema.org markup, spam-protected inquiry/booking form, optional EN | SR bilingual mode, 10-14 days turnaround.
-- **Premium / Custom (from EUR 1,200):** Bespoke brand design system, interactive 3D/WebGL configurators or calculators, custom backend integrations, and full security/QA verification.
+## Transparent Starting Packages (Flexible Scope + Conversion Booster Included)
+- **Starter (EUR 250–350):** Flexible mobile-first one-page website for local small businesses — includes 1 tailored business-boosting feature (e.g. instant WhatsApp/Viber booking, QR menu, or quick estimator), clickable phone/map, contact form, SSL setup, and 30 days of direct post-launch support (5-7 days turnaround).
+- **Business (EUR 550–850 — Recommended):** Multi-page business website built to drive calls and inquiries — structured services/pricing, local SEO & Schema.org markup, spam-protected inquiry/booking form, tailored conversion booster, optional EN | SR bilingual mode (10-14 days turnaround).
+- **Premium / Custom (from EUR 1,100):** Bespoke brand design system, interactive 3D/WebGL configurators or calculators, custom backend integrations, and full security/QA verification.
 
 ## Selected Portfolio & Live Work
 - **VALKYR GT-01 (Interactive 3D WebGL Studio):** https://azartoz.github.io/valkyr-gt-01/ — Real-time 360-degree configurator, cinematic night drive, Web Audio V8 synthesizer, and FastAPI backend.
 - **SOKO R-01 (Acoustic & Telemetry Moto Atelier):** https://azartoz.github.io/soko-r01/ — Procedural 90-degree V4 Web Audio engine, interactive chassis dynamics lab, and HMAC-signed booking API.
-- **Royal Dental Novi Sad (Redesign Study):** Independent local dental clinic redesign study focused on mobile appointment flow, accessible typography, and hardened inquiry validation.
+- **Royal Dental Novi Sad (Redesign Study Prototype):** https://azartoz.github.io/royal-dental-redesign-docs/ — Independent local dental clinic redesign study focused on mobile appointment flow, accessible typography, and hardened inquiry validation.
 
 ## Contact & Availability
 - **Website:** https://angel-solutions.dev/
+- **Phone / WhatsApp / Viber:** +381 64 507 4426 (064/5074426)
 - **Email:** mark@angel-solutions.dev
 - **Languages:** Serbian (SR), English (EN)
 - **Regions Served:** Serbia, Balkan region, Europe, and worldwide (Remote)
