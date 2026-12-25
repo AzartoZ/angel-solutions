@@ -116,6 +116,8 @@ def test_agency_verified_data(client: TestClient) -> None:
     live_urls = [p["url"] for p in data["portfolio"] if p["url"]]
     assert "https://azartoz.github.io/valkyr-gt-01/" in live_urls
     assert "https://azartoz.github.io/soko-r01/" in live_urls
+    assert "https://azartoz.github.io/royal-dental-redesign-docs/" in live_urls
+    assert data["phone"] == "+381 64 507 4426"
 
 
 def test_create_inquiry_persists_sqlite_and_escapes_xss_in_outbox(

@@ -1022,6 +1022,12 @@ html.js-motion .reveal.is-visible {
   color: var(--gold-300);
 }
 
+.study-actions {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+}
+
 /* Process & FAQ */
 .process-grid {
   display: grid;

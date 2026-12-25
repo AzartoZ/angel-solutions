@@ -10,6 +10,7 @@ def get_agency_data() -> dict[str, Any]:
         "name": "Angel Solutions",
         "tagline": {"en": "Web Agency", "sr": "Web Agencija"},
         "email": "mark@angel-solutions.dev",
+        "phone": "+381 64 507 4426",
         "availability": {
             "en": "Serbia, Europe & Worldwide (Remote)",
             "sr": "Srbija, region i inostranstvo (Remote)",
@@ -72,7 +73,7 @@ def get_agency_data() -> dict[str, Any]:
             {
                 "id": "royal-dental-study",
                 "status": "concept_study",
-                "url": None,
+                "url": "https://azartoz.github.io/royal-dental-redesign-docs/",
                 "title": {
                     "en": "Royal Dental Novi Sad (Redesign Study)",
                     "sr": "Royal Dental Novi Sad (Studija redizajna)",
