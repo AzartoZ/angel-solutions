@@ -117,6 +117,14 @@ function initServiceSelectShortcuts() {
       if (select && type) {
         select.value = type;
       }
+      const pkgLabel = link.getAttribute('data-select-package');
+      const msgEl = document.getElementById('c-msg');
+      if (pkgLabel && msgEl && !msgEl.value.trim()) {
+        const isSr = document.documentElement.lang === 'sr';
+        msgEl.value = isSr
+          ? `Zainteresovan/a sam za paket ${pkgLabel}. Moj biznis se bavi: `
+          : `I am interested in the ${pkgLabel} package. My business is: `;
+      }
     });
   });
 }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Angel Solutions | Web Development &amp; Digital Agency</title>
-  <meta name="description" content="Angel Solutions builds fast, mobile-first custom websites, e-commerce stores, landing pages, and web apps in English &amp; Serbian. Reply within 24h." />
+  <meta name="description" content="Angel Solutions builds fast, mobile-first custom websites, 3D web studios, landing pages, and web apps in Serbian &amp; English. Reply within 24h." />
   <link rel="canonical" href="https://angel-solutions.dev/" />
   <link rel="icon" type="image/svg+xml" href="./static/favicon.svg" />
 
@@ -12,12 +12,12 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Angel Solutions" />
   <meta property="og:title" content="Angel Solutions | Web Development &amp; Digital Agency" />
-  <meta property="og:description" content="Bespoke business websites, e-commerce stores, landing pages, and custom web apps tailored to your brand. Bilingual EN | SR." />
+  <meta property="og:description" content="Fast, mobile-first business websites, 3D web studios, landing pages, and custom web apps tailored to your brand. Bilingual SR | EN." />
   <meta property="og:url" content="https://angel-solutions.dev/" />
   <meta property="og:image" content="https://angel-solutions.dev/static/media/og-image.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Angel Solutions | Web Development &amp; Digital Agency" />
-  <meta name="twitter:description" content="Fast, mobile-first custom websites, online stores, and web apps tailored to your brand." />
+  <meta name="twitter:description" content="Fast, mobile-first custom websites, 3D showcases, and web apps tailored to your brand." />
   <meta name="twitter:image" content="https://angel-solutions.dev/static/media/og-image.webp" />
 
   <!-- Google Fonts with latin-ext support for Serbian diacritics -->
@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="./static/css/tokens.css" />
   <link rel="stylesheet" href="./static/css/styles.css" />
 
-  <!-- Schema.org ProfessionalService + FAQPage JSON-LD (Verified Facts Only) -->
+  <!-- Schema.org ProfessionalService + OfferCatalog + FAQPage JSON-LD (Verified Facts Only) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -40,9 +40,37 @@
         "url": "https://angel-solutions.dev/",
         "email": "mark@angel-solutions.dev",
         "image": "https://angel-solutions.dev/static/media/og-image.webp",
-        "areaServed": "Worldwide",
-        "availableLanguage": ["en", "sr"],
-        "description": "Web design and development agency building custom business websites, e-commerce stores, high-converting landing pages, and web applications."
+        "areaServed": ["Serbia", "Europe", "Worldwide"],
+        "availableLanguage": ["sr", "en"],
+        "priceRange": "€300 - €3000+",
+        "description": "Web design and development agency building fast, mobile-first business websites, interactive 3D web studios, e-commerce stores, and custom web applications in Serbian and English.",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Web Development Packages",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "Starter One-Page Website",
+              "priceCurrency": "EUR",
+              "price": "300",
+              "description": "Fast mobile-first one-page website for local small businesses with clickable contact links, map, form, and SSL."
+            },
+            {
+              "@type": "Offer",
+              "name": "Business Website",
+              "priceCurrency": "EUR",
+              "price": "650",
+              "description": "Multi-page business website built to drive calls and inquiries with local SEO, structured data, spam-protected backend form, and optional bilingual SR | EN mode."
+            },
+            {
+              "@type": "Offer",
+              "name": "Premium / Custom 3D & Web App",
+              "priceCurrency": "EUR",
+              "price": "1200",
+              "description": "Bespoke design system, interactive 3D WebGL configurators or custom FastAPI web applications with full security and QA verification."
+            }
+          ]
+        }
       },
       {
         "@type": "FAQPage",
@@ -50,10 +78,18 @@
         "mainEntity": [
           {
             "@type": "Question",
+            "name": "How much does a website cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our Starter one-page package starts at €300 for small local businesses, Business multi-page websites start at €650, and custom 3D or full-stack web apps start at €1,200."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "How long does it take to build a website?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A standard business or landing page takes 1–2 weeks. E-commerce stores and custom web applications usually take 3–6 weeks depending on features."
+              "text": "A Starter one-page site takes 5–7 days, a standard Business website takes 10–14 days, and custom 3D or web applications take 2–5 weeks depending on scope."
             }
           },
           {
@@ -61,7 +97,7 @@
             "name": "Will my site look great on mobile phones?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors."
+              "text": "Yes. Every website we deliver is mobile-first and tested across smartphones, tablets, laptops, and large monitors."
             }
           },
           {
@@ -69,15 +105,7 @@
             "name": "Can you make my website bilingual?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Absolutely — we can add instant language switching (e.g. EN | SR) so you can serve both local and international clients."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you provide redesigns and ongoing maintenance?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. We modernize existing sites, improve loading speed, fix issues, and provide continuous support and SEO optimization."
+              "text": "Absolutely — we build instant language switching (e.g. SR | EN) so you can serve both local Serbian/regional and international clients."
             }
           }
         ]
@@ -130,6 +158,7 @@
           <li><a href="#about" data-en="About" data-sr="O nama">About</a></li>
           <li><a href="#services" data-en="Services" data-sr="Usluge">Services</a></li>
           <li><a href="#portfolio" data-en="Portfolio" data-sr="Portfolio">Portfolio</a></li>
+          <li><a href="#packages" data-en="Packages" data-sr="Paketi">Packages</a></li>
           <li><a href="#process" data-en="Process" data-sr="Proces">Process</a></li>
           <li><a href="#faq" data-en="FAQ" data-sr="Pitanja">FAQ</a></li>
           <li><a href="#contact" data-en="Contact" data-sr="Kontakt">Contact</a></li>
@@ -160,6 +189,7 @@
     <a href="#about" data-en="About" data-sr="O nama">About</a>
     <a href="#services" data-en="Services" data-sr="Usluge">Services</a>
     <a href="#portfolio" data-en="Portfolio" data-sr="Portfolio">Portfolio</a>
+    <a href="#packages" data-en="Packages" data-sr="Paketi">Packages</a>
     <a href="#process" data-en="Process" data-sr="Proces">Process</a>
     <a href="#faq" data-en="FAQ" data-sr="Pitanja">FAQ</a>
     <a href="#contact" data-en="Contact" data-sr="Kontakt">Contact</a>
@@ -172,35 +202,35 @@
     <section id="home" class="hero">
       <div class="hero-badge">
         <span class="pulse-dot" aria-hidden="true"></span>
-        <span data-en="Global Web Development &amp; Design" data-sr="Izrada modernih sajtova po meri">Global Web Development &amp; Design</span>
+        <span data-en="Web Development, 3D &amp; Digital Studio — SR | EN" data-sr="Izrada modernih sajtova, 3D studija i web aplikacija — SR | EN">Web Development, 3D &amp; Digital Studio — SR | EN</span>
       </div>
-      <h1 data-en-html="We Craft Websites That Turn <span class='text-gold-gradient'>Visitors Into Clients</span>" data-sr-html="Pravimo sajtove koji pretvaraju <span class='text-gold-gradient'>posetioce u klijente</span>">
-        We Craft Websites That Turn <span class="text-gold-gradient">Visitors Into Clients</span>
+      <h1>
+        <span data-en="We Craft Websites That Turn " data-sr="Pravimo sajtove koji pretvaraju ">We Craft Websites That Turn </span><span class="text-gold-gradient" data-en="Visitors Into Clients" data-sr="posetioce u klijente">Visitors Into Clients</span>
       </h1>
-      <p class="hero-copy" data-en="From sleek business websites and luxury portfolios to e-commerce stores and custom web apps — Angel Solutions builds fast, responsive digital experiences tailored to your brand." data-sr="Od elegantnih poslovnih sajtova i portfolija do web prodavnica i aplikacija po meri — Angel Solutions izrađuje brza i responzivna digitalna rešenja prilagođena vašem brendu.">
-        From sleek business websites and luxury portfolios to e-commerce stores and custom web apps — Angel Solutions builds fast, responsive digital experiences tailored to your brand.
+      <p class="hero-copy" data-en="From fast business websites and local clinic redesigns to interactive 3D WebGL studios and full-stack web apps — Angel Solutions delivers clean, high-speed digital products tailored to your goals." data-sr="Od brzih poslovnih sajtova i redizajna lokalnih firmi do interaktivnih 3D WebGL studija i web aplikacija — Angel Solutions izrađuje čista, brza i pouzdana digitalna rešenja prilagođena vašem budžetu i cilju.">
+        From fast business websites and local clinic redesigns to interactive 3D WebGL studios and full-stack web apps — Angel Solutions delivers clean, high-speed digital products tailored to your goals.
       </p>
       <div class="hero-actions">
         <a href="#contact" class="btn btn-gold" data-en="Start a Project" data-sr="Započni projekat">Start a Project</a>
-        <a href="#portfolio" class="btn btn-outline" data-en="View Portfolio" data-sr="Pogledaj portfolio">View Portfolio</a>
+        <a href="#portfolio" class="btn btn-outline" data-en="Explore Live Work" data-sr="Pogledaj naše radove">Explore Live Work</a>
       </div>
 
       <div class="trust-bar reveal">
         <div class="trust-card">
-          <div class="trust-value"><span class="counter" data-target="40" data-suffix="+" data-decimals="0">40+</span></div>
-          <div class="trust-label" data-en="Sites Launched" data-sr="Lansiranih sajtova">Sites Launched</div>
+          <div class="trust-value"><span class="counter" data-target="100" data-suffix="%" data-decimals="0">100%</span></div>
+          <div class="trust-label" data-en="Mobile-First Design" data-sr="Prilagođeno mobilnim">Mobile-First Design</div>
         </div>
         <div class="trust-card">
-          <div class="trust-value"><span class="counter" data-target="100" data-suffix="%" data-decimals="0">100%</span></div>
-          <div class="trust-label" data-en="Mobile Responsive" data-sr="Prilagođeno mobilnim">Mobile Responsive</div>
+          <div class="trust-value">7–14d</div>
+          <div class="trust-label" data-en="Typical Launch" data-sr="Tipičan rok izrade">Typical Launch</div>
         </div>
         <div class="trust-card">
           <div class="trust-value"><span class="counter" data-target="24" data-suffix="h" data-decimals="0">24h</span></div>
           <div class="trust-label" data-en="Response Time" data-sr="Vreme odgovora">Response Time</div>
         </div>
         <div class="trust-card">
-          <div class="trust-value"><span class="counter" data-target="5.0" data-suffix="" data-decimals="1">5.0</span></div>
-          <div class="trust-label" data-en="Client Rating" data-sr="Ocena klijenata">Client Rating</div>
+          <div class="trust-value">SR | EN</div>
+          <div class="trust-label" data-en="Bilingual Ready" data-sr="Dvojezična izrada">Bilingual Ready</div>
         </div>
       </div>
     </section>
@@ -209,34 +239,34 @@
     <section id="about" class="reveal">
       <div class="surface-white">
         <span class="eyebrow" data-en="About Angel Solutions" data-sr="O agenciji Angel Solutions">About Angel Solutions</span>
-        <h2 class="section-title" data-en="Custom websites built for any industry" data-sr="Sajtovi po meri za bilo koju delatnost">Custom websites built for any industry</h2>
+        <h2 class="section-title" data-en="Custom websites engineered for real business results" data-sr="Sajtovi po meri pravljeni da donose realne upite i pozive">Custom websites engineered for real business results</h2>
 
         <div class="about-grid">
           <div class="about-copy">
-            <p data-en="Angel Solutions is a modern web design and development agency dedicated to building any type of custom website your business needs — from polished presentation sites and creative portfolios to full-featured online stores and custom web applications." data-sr="Angel Solutions je moderna agencija za web dizajn i razvoj posvećena izradi bilo koje vrste sajta — od prezentacionih stranica i kreativnih portfolija do naprednih online prodavnica i web aplikacija po meri.">
-              Angel Solutions is a modern web design and development agency dedicated to building any type of custom website your business needs — from polished presentation sites and creative portfolios to full-featured online stores and custom web applications.
+            <p data-en="Angel Solutions is a modern web engineering and design studio serving local businesses in Serbia and international clients worldwide. Whether you need a clean one-page site to get online fast or an interactive 3D web application, every line of code is built for speed, clarity, and security." data-sr="Angel Solutions je moderan studio za web dizajn i razvoj koji radi sa lokalnim firmama u Srbiji, regionu i klijentima u inostranstvu. Bilo da vam treba brz i čist prezentacioni sajt za početak ili napredna 3D web aplikacija, svaki projekat gradimo sa fokusom na brzinu, preglednost i sigurnost.">
+              Angel Solutions is a modern web engineering and design studio serving local businesses in Serbia and international clients worldwide. Whether you need a clean one-page site to get online fast or an interactive 3D web application, every line of code is built for speed, clarity, and security.
             </p>
-            <p data-en="Every project is engineered with clean code, strong visual identity, SEO-ready structure, and seamless performance across mobile phones, tablets, and desktops." data-sr="Svaki projekat gradimo čistim kodom, jasnim vizuelnim identitetom, SEO strukturom i besprekornim performansama na telefonima, tabletima i računarima.">
-              Every project is engineered with clean code, strong visual identity, SEO-ready structure, and seamless performance across mobile phones, tablets, and desktops.
+            <p data-en="We avoid bloated templates and hidden fees: you get clean architecture, verified mobile usability, SEO-ready structure, and clear scope matched to your budget." data-sr="Ne koristimo teške i spore šablone bez kontrole — dobijate čist kod, proveren mobilni prikaz, tehnički SEO temelj i jasno definisan obim posla bez skrivenih troškova.">
+              We avoid bloated templates and hidden fees: you get clean architecture, verified mobile usability, SEO-ready structure, and clear scope matched to your budget.
             </p>
           </div>
           <div class="pillars-box">
             <h3 data-en="Why Choose Us" data-sr="Zašto izabrati nas">Why Choose Us</h3>
             <div class="pillar-item">
               <span class="pillar-check" aria-hidden="true">✓</span>
-              <span data-en="Unique design matched to your brand identity" data-sr="Jedinstven dizajn prilagođen vašem brendu">Unique design matched to your brand identity</span>
+              <span data-en="Tailored scope — from lean €300 Starter sites to custom 3D web apps" data-sr="Jasan obim za svaki budžet — od Starter paketa (300 €) do 3D web aplikacija">Tailored scope — from lean €300 Starter sites to custom 3D web apps</span>
             </div>
             <div class="pillar-item">
               <span class="pillar-check" aria-hidden="true">✓</span>
-              <span data-en="Fast, secure &amp; SEO-friendly architecture" data-sr="Brza, sigurna i SEO optimizovana struktura">Fast, secure &amp; SEO-friendly architecture</span>
+              <span data-en="Fast loading, hardened security headers &amp; SEO-ready markup" data-sr="Brzo učitavanje, bezbednosni standardi i tehnički SEO od prvog dana">Fast loading, hardened security headers &amp; SEO-ready markup</span>
             </div>
             <div class="pillar-item">
               <span class="pillar-check" aria-hidden="true">✓</span>
-              <span data-en="Bilingual &amp; international-ready websites" data-sr="Dvojezični sajtovi spremni za strano tržište">Bilingual &amp; international-ready websites</span>
+              <span data-en="Bilingual SR | EN support for regional and global growth" data-sr="Dvojezična SR | EN izrada za domaće i strano tržište">Bilingual SR | EN support for regional and global growth</span>
             </div>
             <div class="pillar-item">
               <span class="pillar-check" aria-hidden="true">✓</span>
-              <span data-en="Clear communication &amp; reliable deadlines" data-sr="Jasna komunikacija i poštovanje rokova">Clear communication &amp; reliable deadlines</span>
+              <span data-en="Clear communication &amp; reliable deadlines" data-sr="Jasna komunikacija i poštovanje dogovorenih rokova">Clear communication &amp; reliable deadlines</span>
             </div>
           </div>
         </div>
@@ -248,8 +278,8 @@
       <div class="section-header-center">
         <span class="eyebrow" data-en="Services" data-sr="Usluge">Services</span>
         <h2 class="section-title" data-en="What We Build" data-sr="Šta izrađujemo">What We Build</h2>
-        <p class="section-subtitle" data-en="End-to-end web development services designed to help businesses stand out and grow online." data-sr="Kompletna izrada sajtova sa ciljem da vaš biznis izgleda profesionalno i privuče klijente.">
-          End-to-end web development services designed to help businesses stand out and grow online.
+        <p class="section-subtitle" data-en="End-to-end web development services designed to help businesses stand out and convert visitors into inquiries." data-sr="Kompletna izrada sajtova sa ciljem da vaš biznis izgleda profesionalno i privuče više poziva i klijenata.">
+          End-to-end web development services designed to help businesses stand out and convert visitors into inquiries.
         </p>
       </div>
 
@@ -277,7 +307,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
           </div>
           <h3 data-en="Landing Pages" data-sr="Landing stranice">Landing Pages</h3>
-          <p data-en="High-converting single-page sites built to capture leads and promote your offers." data-sr="Fokusirane stranice dizajnirane da privuku upite i predstave vašu ponudu.">High-converting single-page sites built to capture leads and promote your offers.</p>
+          <p data-en="High-converting single-page sites built to capture leads and promote your offers." data-sr="Fokusirane jednopage stranice dizajnirane da brzo donesu pozive i upite.">High-converting single-page sites built to capture leads and promote your offers.</p>
           <a href="#contact" class="service-cta-link" data-select-project="landing" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
         </article>
 
@@ -285,8 +315,8 @@
           <div class="service-icon" aria-hidden="true">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
           </div>
-          <h3 data-en="Web Apps" data-sr="Web aplikacije">Web Apps</h3>
-          <p data-en="Interactive dashboards, booking systems, and tailored tools built for your workflow." data-sr="Interaktivni paneli, sistemi za zakazivanje i alati prilagođeni vašem poslovanju.">Interactive dashboards, booking systems, and tailored tools built for your workflow.</p>
+          <h3 data-en="3D Studios &amp; Web Apps" data-sr="3D studiji i web aplikacije">3D Studios &amp; Web Apps</h3>
+          <p data-en="Interactive 3D WebGL configurators, booking systems, and tailored tools for your workflow." data-sr="Interaktivni 3D WebGL konfiguratori, sistemi za zakazivanje i alati po meri vašeg posla.">Interactive 3D WebGL configurators, booking systems, and tailored tools for your workflow.</p>
           <a href="#contact" class="service-cta-link" data-select-project="app" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
         </article>
 
@@ -304,93 +334,171 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
           </div>
           <h3 data-en="Maintenance &amp; SEO" data-sr="Održavanje i SEO">Maintenance &amp; SEO</h3>
-          <p data-en="Security updates, technical SEO, backups, and ongoing technical support." data-sr="Sigurnosna ažuriranja, tehnički SEO, bekapi i stalna tehnička podrška.">Security updates, technical SEO, backups, and ongoing technical support.</p>
+          <p data-en="Security updates, local &amp; technical SEO, backups, and ongoing technical support." data-sr="Sigurnosna ažuriranja, lokalni i tehnički SEO, bekapi i stalna tehnička podrška.">Security updates, local &amp; technical SEO, backups, and ongoing technical support.</p>
           <a href="#contact" class="service-cta-link" data-select-project="maintenance" data-en="Request quote →" data-sr="Zatraži ponudu →">Request quote →</a>
         </article>
       </div>
     </section>
 
-    <!-- PORTFOLIO (3 INTERACTIVE LIVE DEMOS) -->
+    <!-- PORTFOLIO (VERIFIED LIVE PROJECTS & REDESIGN STUDY) -->
     <section id="portfolio" class="reveal">
       <div class="portfolio-header">
         <div>
           <span class="eyebrow" data-en="Portfolio" data-sr="Portfolio">Portfolio</span>
-          <h2 class="section-title" data-en="Interactive Live Demos" data-sr="Interaktivni demo sajtovi">Interactive Live Demos</h2>
+          <h2 class="section-title" data-en="Selected Live Projects" data-sr="Dosadašnji radovi i studije">Selected Live Projects</h2>
         </div>
         <a href="#contact" class="portfolio-link" data-en="Request your custom site →" data-sr="Zatražite svoj sajt po meri →">Request your custom site →</a>
       </div>
 
       <div class="portfolio-grid">
+        <!-- 1. VALKYR GT-01 (LIVE LINK) -->
         <article class="portfolio-card">
-          <div class="thumb thumb-wood" aria-hidden="true">
+          <div class="thumb thumb-valkyr" aria-hidden="true">
             <div class="thumb-top">
-              <span style="font-family: var(--font-display); font-style: italic; color: #f7f1e3; font-size: 0.95rem;" data-en="Oak &amp; Form" data-sr="Hrast &amp; Forma">Oak &amp; Form</span>
-              <span class="thumb-badge" style="background: rgba(247,241,227,0.16); color: #f7f1e3; border: 1px solid rgba(247,241,227,0.35);" data-en="Artisan" data-sr="Zanat">Artisan</span>
+              <span class="thumb-brand thumb-brand-mono">VALKYR GT-01</span>
+              <span class="thumb-badge thumb-badge-live" data-en="● Live 3D" data-sr="● Uživo 3D">● Live 3D</span>
             </div>
-            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;">
-              <div style="height: 36px; border-radius: 6px; background: rgba(247,241,227,0.14); border: 1px solid rgba(247,241,227,0.28);"></div>
-              <div style="height: 36px; border-radius: 6px; background: rgba(247,241,227,0.24); border: 1px solid rgba(247,241,227,0.28);"></div>
-              <div style="height: 36px; border-radius: 6px; background: rgba(247,241,227,0.14); border: 1px solid rgba(247,241,227,0.28);"></div>
+            <div class="thumb-visual-bar">
+              <span class="thumb-chip">360° WebGL</span>
+              <span class="thumb-chip">V8 Audio</span>
+              <span class="thumb-chip">FastAPI</span>
             </div>
           </div>
           <div class="portfolio-body">
             <div class="tags-row">
-              <span class="tag-gold" data-en="Woodworking" data-sr="Stolarija">Woodworking</span>
-              <span class="tag-soft" data-en="Carpentry" data-sr="Nameštaj">Carpentry</span>
+              <span class="tag-gold" data-en="3D WebGL Studio" data-sr="3D WebGL Studio">3D WebGL Studio</span>
+              <span class="tag-soft" data-en="Interactive Configurator" data-sr="360° Konfigurator">Interactive Configurator</span>
             </div>
-            <h3 data-en="Oak &amp; Form Carpentry" data-sr="Hrast &amp; Forma Stolarija">Oak &amp; Form Carpentry</h3>
-            <p data-en="Warm walnut &amp; cream showcase for custom solid wood tables, sideboards, and libraries." data-sr="Topao rustičan sajt za ručno rađene stolove, komode i biblioteke od punog drveta.">Warm walnut &amp; cream showcase for custom solid wood tables, sideboards, and libraries.</p>
-            <button type="button" class="btn-preview" data-open-demo="wood" data-en="Live Preview ↗" data-sr="Pogledaj sajt ↗">Live Preview ↗</button>
+            <h3>VALKYR GT-01</h3>
+            <p data-en="Interactive 3D WebGL studio with a real-time 360° paint &amp; driving-mode configurator, cinematic night drive, Web Audio V8 synth, and FastAPI backend." data-sr="Interaktivna 3D WebGL studija sa real-time 360° konfiguratorom boje i režima vožnje, noćnom kinematografskom vožnjom, Web Audio V8 sintisajzerom i FastAPI backendom.">
+              Interactive 3D WebGL studio with a real-time 360° paint &amp; driving-mode configurator, cinematic night drive, Web Audio V8 synth, and FastAPI backend.
+            </p>
+            <a href="https://azartoz.github.io/valkyr-gt-01/" target="_blank" rel="noopener noreferrer" class="btn-preview" data-en="Open Live Project ↗" data-sr="Otvori projekat uživo ↗">Open Live Project ↗</a>
           </div>
         </article>
 
+        <!-- 2. SOKO R-01 (LIVE LINK) -->
         <article class="portfolio-card">
-          <div class="thumb thumb-nails" aria-hidden="true">
+          <div class="thumb thumb-soko" aria-hidden="true">
             <div class="thumb-top">
-              <span style="font-family: var(--font-display); font-style: italic; color: #2b1d20; font-weight: 700; font-size: 0.95rem;">Luxe Nails</span>
-              <span class="thumb-badge" style="background: rgba(255,255,255,0.86); color: #7D3C47;" data-en="Glamour" data-sr="Glamur">Glamour</span>
+              <span class="thumb-brand thumb-brand-mono">SOKO R-01</span>
+              <span class="thumb-badge thumb-badge-live" data-en="● Live App" data-sr="● Uživo App">● Live App</span>
             </div>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-              <div style="height: 44px; border-radius: 8px; background: rgba(255,255,255,0.72); border: 1px solid rgba(183,110,121,0.35);"></div>
-              <div style="height: 44px; border-radius: 8px; background: rgba(255,255,255,0.52); border: 1px solid rgba(183,110,121,0.35);"></div>
+            <div class="thumb-visual-bar">
+              <span class="thumb-chip">90° V4 Synth</span>
+              <span class="thumb-chip">Physics Lab</span>
+              <span class="thumb-chip">HMAC API</span>
             </div>
           </div>
           <div class="portfolio-body">
             <div class="tags-row">
-              <span class="tag-gold" data-en="Beauty" data-sr="Lepota">Beauty</span>
-              <span class="tag-soft" data-en="Nail Studio" data-sr="Salon za nokte">Nail Studio</span>
+              <span class="tag-gold" data-en="Telemetry Web App" data-sr="Telemetrija &amp; Zvuk">Telemetry Web App</span>
+              <span class="tag-soft" data-en="Full-Stack" data-sr="Full-Stack">Full-Stack</span>
             </div>
-            <h3 data-en="Luxe Nails Studio" data-sr="Luxe Nails Studio">Luxe Nails Studio</h3>
-            <p data-en="Chic blush pink &amp; rose gold beauty website featuring gallery, hygiene standards, and booking." data-sr="Glamurozan sajt u blush pink i rose gold tonovima sa galerijom, cenovnikom i zakazivanjem.">Chic blush pink &amp; rose gold beauty website featuring gallery, hygiene standards, and booking.</p>
-            <button type="button" class="btn-preview" data-open-demo="nails" data-en="Live Preview ↗" data-sr="Pogledaj sajt ↗">Live Preview ↗</button>
+            <h3>SOKO R-01</h3>
+            <p data-en="Acoustic &amp; telemetry motorcycle atelier featuring a procedural 90° V4 Web Audio synthesizer, chassis dynamics simulator, and HMAC-signed booking backend." data-sr="Akustični i telemetrijski moto atelier sa proceduralnim 90° V4 Web Audio sintetizatorom, laboratorijom dinamike šasije i sigurnim rezervacionim backendom.">
+              Acoustic &amp; telemetry motorcycle atelier featuring a procedural 90° V4 Web Audio synthesizer, chassis dynamics simulator, and HMAC-signed booking backend.
+            </p>
+            <a href="https://azartoz.github.io/soko-r01/" target="_blank" rel="noopener noreferrer" class="btn-preview" data-en="Open Live Project ↗" data-sr="Otvori projekat uživo ↗">Open Live Project ↗</a>
           </div>
         </article>
 
+        <!-- 3. ROYAL DENTAL NOVI SAD (REDESIGN CONCEPT STUDY) -->
         <article class="portfolio-card">
-          <div class="thumb thumb-cafe" aria-hidden="true">
+          <div class="thumb thumb-dental" aria-hidden="true">
             <div class="thumb-top">
-              <span style="font-family: var(--font-mono); font-weight: 700; color: #00f0ff; font-size: 0.9rem;">PIXELHUB</span>
-              <span class="thumb-badge" style="background: rgba(0,240,255,0.14); color: #4ade80; border: 1px solid rgba(74,222,128,0.4);">● LIVE</span>
+              <span class="thumb-brand thumb-brand-serif">Royal Dental</span>
+              <span class="thumb-badge thumb-badge-concept" data-en="Redesign Study" data-sr="Studija redizajna">Redesign Study</span>
             </div>
-            <div style="height: 44px; border-radius: 8px; background: rgba(18,26,51,0.92); border: 1px solid rgba(0,240,255,0.4); display: flex; align-items: center; padding: 0 12px; gap: 10px;">
-              <div style="width: 24px; height: 24px; border-radius: 5px; background: rgba(157,78,221,0.3); border: 1px solid #9d4edd;"></div>
-              <div style="flex: 1; display: flex; flex-direction: column; gap: 5px;">
-                <div style="height: 5px; width: 72%; border-radius: 3px; background: rgba(0,240,255,0.5);"></div>
-                <div style="height: 5px; width: 45%; border-radius: 3px; background: rgba(157,78,221,0.6);"></div>
-              </div>
+            <div class="thumb-visual-bar">
+              <span class="thumb-chip thumb-chip-light">Mobile-First</span>
+              <span class="thumb-chip thumb-chip-light">WCAG AA+</span>
+              <span class="thumb-chip thumb-chip-light">Booking API</span>
             </div>
           </div>
           <div class="portfolio-body">
             <div class="tags-row">
-              <span class="tag-gold" data-en="Gaming Cafe" data-sr="Internet kafić">Gaming Cafe</span>
-              <span class="tag-soft" data-en="Neon Lounge" data-sr="Gaming lounge">Neon Lounge</span>
+              <span class="tag-gold" data-en="Local Clinic" data-sr="Lokalna ordinacija">Local Clinic</span>
+              <span class="tag-soft" data-en="Concept Redesign" data-sr="Koncept redizajna">Concept Redesign</span>
             </div>
-            <h3 data-en="PixelHub Cafe" data-sr="PixelHub Cafe">PixelHub Cafe</h3>
-            <p data-en="Animated cyber arena with RGB glow, hardware specs, live 6-PC booking grid, and contact info." data-sr="Animirana gaming arena sa RGB efektima, hardverom, statusom 6 računara i kontakt podacima.">Animated cyber arena with RGB glow, hardware specs, live 6-PC booking grid, and contact info.</p>
-            <button type="button" class="btn-preview" data-open-demo="cafe" data-en="Live Preview ↗" data-sr="Pogledaj sajt ↗">Live Preview ↗</button>
+            <h3 data-en="Royal Dental — Redesign Study" data-sr="Royal Dental — Studija redizajna">Royal Dental — Redesign Study</h3>
+            <p data-en="Independent redesign study for a dental clinic in Novi Sad focused on mobile appointment booking, clear service hierarchy, and hardened form validation." data-sr="Nezavisna studija redizajna za stomatološku ordinaciju u Novom Sadu sa fokusom na brzo mobilno zakazivanje, jasne usluge i bezbednu validaciju upita.">
+              Independent redesign study for a dental clinic in Novi Sad focused on mobile appointment booking, clear service hierarchy, and hardened form validation.
+            </p>
+            <button type="button" class="btn-preview" data-open-study="royal-dental" data-en="View Case Study ↗" data-sr="Pogledaj studiju ↗">View Case Study ↗</button>
           </div>
         </article>
       </div>
+    </section>
+
+    <!-- PACKAGES / TRANSPARENT TIERS -->
+    <section id="packages" class="reveal">
+      <div class="section-header-center">
+        <span class="eyebrow" data-en="Transparent Packages" data-sr="Paketi i okvirne cene">Transparent Packages</span>
+        <h2 class="section-title" data-en="Clear scope for every stage of your business" data-sr="Jasan obim za svaki budžet i fazu biznisa">Clear scope for every stage of your business</h2>
+        <p class="section-subtitle" data-en="Start lean with a clean one-page site or scale straight to a conversion-focused business website or custom 3D showcase." data-sr="Krenite jednostavno uz čist Starter sajt ili izaberite Biznis paket napravljen da donosi više poziva i Google vidljivosti.">
+          Start lean with a clean one-page site or scale straight to a conversion-focused business website or custom 3D showcase.
+        </p>
+      </div>
+
+      <div class="packages-grid">
+        <article class="package-card">
+          <div class="package-head">
+            <span class="package-tier" data-en="Starter" data-sr="Starter">Starter</span>
+            <div class="package-price" data-en="From €300" data-sr="Od 300 €">From €300</div>
+            <p class="package-sub" data-en="Lean one-page website for small local businesses that need a clean online presence fast." data-sr="Čist, brz jednopage sajt za manje lokalne biznise kojima treba pouzdano prisustvo na mreži.">
+              Lean one-page website for small local businesses that need a clean online presence fast.
+            </p>
+          </div>
+          <ul class="package-features">
+            <li data-en="Focused single-page mobile-first layout" data-sr="Pregledna jedna stranica prilagođena telefonu">Focused single-page mobile-first layout</li>
+            <li data-en="Clickable phone, Google Map &amp; contact form" data-sr="Klikabilan telefon, Google mapa i kontakt forma">Clickable phone, Google Map &amp; contact form</li>
+            <li data-en="Fast loading, HTTPS/SSL &amp; basic metadata" data-sr="Brzo učitavanje, HTTPS/SSL i osnovni SEO tagovi">Fast loading, HTTPS/SSL &amp; basic metadata</li>
+            <li data-en="Turnaround: 5–7 business days" data-sr="Rok izrade: 5–7 radnih dana">Turnaround: 5–7 business days</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full" data-select-project="landing" data-select-package="Starter (€300+)" data-en="Choose Starter" data-sr="Izaberi Starter">Choose Starter</a>
+        </article>
+
+        <article class="package-card is-featured">
+          <span class="package-badge" data-en="Most Popular" data-sr="Najbolji odnos vrednosti">Most Popular</span>
+          <div class="package-head">
+            <span class="package-tier" data-en="Business" data-sr="Biznis">Business</span>
+            <div class="package-price" data-en="From €650" data-sr="Od 650 €">From €650</div>
+            <p class="package-sub" data-en="Built to rank locally and turn website visitors into booked calls and client inquiries." data-sr="Napravljen da vas klijenti lakše nađu na Google-u i pretvori posete u pozive i zakazivanja.">
+              Built to rank locally and turn website visitors into booked calls and client inquiries.
+            </p>
+          </div>
+          <ul class="package-features">
+            <li data-en="Multi-page structure (Services, Pricing, FAQ, Contact)" data-sr="Više stranica (Usluge, Cenovnik, FAQ, Kontakt)">Multi-page structure (Services, Pricing, FAQ, Contact)</li>
+            <li data-en="Local SEO, Schema.org structured data &amp; speed tuning" data-sr="Lokalni SEO, Schema.org struktura i optimizacija brzine">Local SEO, Schema.org structured data &amp; speed tuning</li>
+            <li data-en="Spam-protected inquiry/booking backend API" data-sr="Bezbedna forma/zakazivanje sa zaštitom od spama">Spam-protected inquiry/booking backend API</li>
+            <li data-en="Optional bilingual SR | EN instant switcher" data-sr="Opciono dvojezična SR | EN verzija">Optional bilingual SR | EN instant switcher</li>
+            <li data-en="Turnaround: 10–14 business days" data-sr="Rok izrade: 10–14 radnih dana">Turnaround: 10–14 business days</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold btn-full" data-select-project="custom" data-select-package="Business (€650+)" data-en="Choose Business" data-sr="Izaberi Biznis">Choose Business</a>
+        </article>
+
+        <article class="package-card">
+          <div class="package-head">
+            <span class="package-tier" data-en="Premium / Custom" data-sr="Premium / Po meri">Premium / Custom</span>
+            <div class="package-price" data-en="From €1,200" data-sr="Od 1.200 €">From €1,200</div>
+            <p class="package-sub" data-en="For standout brands needing interactive 3D showcases, e-commerce, or bespoke web apps." data-sr="Za brendove kojima treba unikatan dizajn, 3D konfigurator, web prodavnica ili aplikacija.">
+              For standout brands needing interactive 3D showcases, e-commerce, or bespoke web apps.
+            </p>
+          </div>
+          <ul class="package-features">
+            <li data-en="Bespoke visual identity &amp; custom design tokens" data-sr="Unikatan vizuelni identitet i dizajn sistem po meri">Bespoke visual identity &amp; custom design tokens</li>
+            <li data-en="Interactive 3D / WebGL product studios or calculators" data-sr="Interaktivni 3D / WebGL prikazi ili kalkulatori">Interactive 3D / WebGL product studios or calculators</li>
+            <li data-en="Custom FastAPI backend, database &amp; integrations" data-sr="Prilagođen FastAPI backend, baza i integracije">Custom FastAPI backend, database &amp; integrations</li>
+            <li data-en="Full automated QA &amp; security hardening" data-sr="Kompletna QA i bezbednosna provera pre objave">Full automated QA &amp; security hardening</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full" data-select-project="app" data-select-package="Premium (€1,200+)" data-en="Request Custom Scope" data-sr="Zatraži ponudu po meri">Request Custom Scope</a>
+        </article>
+      </div>
+
+      <p class="packages-note" data-en="Not sure which package fits? Share your goals and approximate budget — we will recommend the highest-value option without upselling features you do not need." data-sr="Niste sigurni koji paket vam odgovara? Napišite nam ukratko šta radite i okvirni budžet — predložićemo rešenje koje daje najviše vrednosti bez nepotrebnih troškova.">
+        Not sure which package fits? Share your goals and approximate budget — we will recommend the highest-value option without upselling features you do not need.
+      </p>
     </section>
 
     <!-- PROCESS (4 STEPS) -->
@@ -403,7 +511,7 @@
         <div class="process-card">
           <span class="step-num">01</span>
           <h3 data-en="Discovery" data-sr="Dogovor">Discovery</h3>
-          <p data-en="We discuss your goals, style, content, and target audience." data-sr="Definišemo ciljeve, stil, sadržaj i vašu ciljnu publiku.">We discuss your goals, style, content, and target audience.</p>
+          <p data-en="We align on your goals, package scope, content, and target audience." data-sr="Definišemo ciljeve, obim paketa, sadržaj i vašu ciljnu publiku.">We align on your goals, package scope, content, and target audience.</p>
         </div>
         <div class="process-card">
           <span class="step-num">02</span>
@@ -432,38 +540,38 @@
       <div class="faq-list">
         <div class="faq-item">
           <button type="button" class="faq-trigger" id="faq-btn-1" aria-expanded="false" aria-controls="faq-panel-1">
-            <span data-en="How long does it take to build a website?" data-sr="Koliko traje izrada sajta?">How long does it take to build a website?</span>
+            <span data-en="How much does a website cost?" data-sr="Koliko košta izrada sajta?">How much does a website cost?</span>
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-content" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
-            <p data-en="A standard business or landing page takes 1–2 weeks. E-commerce stores and custom web applications usually take 3–6 weeks depending on features." data-sr="Standardni poslovni ili prezentacioni sajt traje 1–2 nedelje. Web prodavnice i napredne aplikacije obično traju 3–6 nedelja.">A standard business or landing page takes 1–2 weeks. E-commerce stores and custom web applications usually take 3–6 weeks depending on features.</p>
+            <p data-en="Our Starter one-page website starts at €300 for small local businesses, Business multi-page websites start at €650, and custom 3D or full-stack web apps start at €1,200." data-sr="Starter jednopage sajt za manje lokalne biznise kreće od 300 €, Biznis sajt sa više stranica i lokalnim SEO-om od 650 €, a unikatne 3D i web aplikacije od 1.200 €.">Our Starter one-page website starts at €300 for small local businesses, Business multi-page websites start at €650, and custom 3D or full-stack web apps start at €1,200.</p>
           </div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-trigger" id="faq-btn-2" aria-expanded="false" aria-controls="faq-panel-2">
-            <span data-en="Will my site look great on mobile phones?" data-sr="Da li će sajt lepo raditi na mobilnim telefonima?">Will my site look great on mobile phones?</span>
+            <span data-en="How long does it take to build a website?" data-sr="Koliko traje izrada sajta?">How long does it take to build a website?</span>
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-content" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
-            <p data-en="Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors." data-sr="Da. Svaki sajt pravimo mobile-first i detaljno ga testiramo na telefonima, tabletima i računarima.">Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors.</p>
+            <p data-en="A Starter one-page site takes 5–7 business days, a Business website takes 10–14 days, and custom 3D or web applications usually take 2–5 weeks depending on features." data-sr="Starter jednopage sajt je gotov za 5–7 radnih dana, Biznis sajt traje 10–14 dana, dok kompleksnije web prodavnice i 3D aplikacije traju 2–5 nedelja.">A Starter one-page site takes 5–7 business days, a Business website takes 10–14 days, and custom 3D or web applications usually take 2–5 weeks depending on features.</p>
           </div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-trigger" id="faq-btn-3" aria-expanded="false" aria-controls="faq-panel-3">
-            <span data-en="Can you make my website bilingual?" data-sr="Može li sajt da bude na više jezika?">Can you make my website bilingual?</span>
+            <span data-en="Will my site look great on mobile phones?" data-sr="Da li će sajt lepo raditi na mobilnim telefonima?">Will my site look great on mobile phones?</span>
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-content" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
-            <p data-en="Absolutely — just like this page, we can add instant language switching (e.g. EN | SR) so you can serve both local and international clients." data-sr="Naravno — baš kao i ovaj sajt, možemo ubaciti EN | SR prekidač za domaće i strane klijente.">Absolutely — just like this page, we can add instant language switching (e.g. EN | SR) so you can serve both local and international clients.</p>
+            <p data-en="Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors." data-sr="Da. Svaki sajt pravimo mobile-first i detaljno ga testiramo na telefonima, tabletima i računarima.">Yes. Every website we deliver is mobile-first and carefully tested across smartphones, tablets, laptops, and large monitors.</p>
           </div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-trigger" id="faq-btn-4" aria-expanded="false" aria-controls="faq-panel-4">
-            <span data-en="Do you provide redesigns and ongoing maintenance?" data-sr="Da li radite redizajn i održavanje?">Do you provide redesigns and ongoing maintenance?</span>
+            <span data-en="Can you make my website bilingual and handle hosting?" data-sr="Može li sajt da bude dvojezičan i da li pomažete oko hostinga?">Can you make my website bilingual and handle hosting?</span>
             <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </button>
           <div class="faq-content" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
-            <p data-en="Yes. We modernize existing sites, improve loading speed, fix issues, and provide continuous support and SEO optimization." data-sr="Da. Modernizujemo postojeće sajtove, ubrzavamo učitavanje, rešavamo probleme i nudimo SEO podršku.">Yes. We modernize existing sites, improve loading speed, fix issues, and provide continuous support and SEO optimization.</p>
+            <p data-en="Absolutely — just like this page, we build instant SR | EN switching and help you set up fast European hosting, SSL, domain DNS, and business email." data-sr="Naravno — baš kao i ovaj sajt, ugrađujemo instant SR | EN prekidač i pomažemo oko brzog evropskog hostinga, SSL sertifikata, domena i poslovnog mejla.">Absolutely — just like this page, we build instant SR | EN switching and help you set up fast European hosting, SSL, domain DNS, and business email.</p>
           </div>
         </div>
       </div>
@@ -485,7 +593,7 @@
             </div>
             <div class="contact-info-item">
               <small data-en="Availability" data-sr="Dostupnost">Availability</small>
-              <span data-en="Worldwide &amp; Remote" data-sr="Ceo svet (Remote)">Worldwide &amp; Remote</span>
+              <span data-en="Serbia, Europe &amp; Worldwide (Remote)" data-sr="Srbija, region i inostranstvo (Remote)">Serbia, Europe &amp; Worldwide (Remote)</span>
             </div>
           </div>
         </div>
@@ -512,11 +620,11 @@
           <div class="form-group">
             <label for="c-type" data-en="Project Type" data-sr="Vrsta sajta">Project Type</label>
             <select id="c-type" name="project_type" class="form-control" aria-describedby="err-type">
-              <option value="custom" data-en="Custom Website / Portfolio" data-sr="Sajt po meri / Portfolio">Custom Website / Portfolio</option>
-              <option value="shop" data-en="E-Commerce Store" data-sr="Web prodavnica">E-Commerce Store</option>
-              <option value="landing" data-en="Landing Page" data-sr="Landing stranica">Landing Page</option>
-              <option value="app" data-en="Custom Web App" data-sr="Web aplikacija po meri">Custom Web App</option>
+              <option value="custom" data-en="Business Website / Custom Portfolio" data-sr="Poslovni sajt / Portfolio po meri">Business Website / Custom Portfolio</option>
+              <option value="landing" data-en="Starter One-Page / Landing Page" data-sr="Starter jednopage / Landing stranica">Starter One-Page / Landing Page</option>
               <option value="redesign" data-en="Redesign &amp; Speed Optimization" data-sr="Redizajn i ubrzanje postojećeg sajta">Redesign &amp; Speed Optimization</option>
+              <option value="app" data-en="3D Studio / Custom Web App" data-sr="3D Studio / Web aplikacija po meri">3D Studio / Custom Web App</option>
+              <option value="shop" data-en="E-Commerce Store" data-sr="Web prodavnica">E-Commerce Store</option>
               <option value="maintenance" data-en="Maintenance &amp; Technical SEO" data-sr="Održavanje i tehnički SEO">Maintenance &amp; Technical SEO</option>
             </select>
             <span id="err-type" class="field-error" aria-live="polite"></span>
@@ -524,19 +632,19 @@
 
           <div class="form-group">
             <label for="c-msg" data-en="Message *" data-sr="Poruka *">Message *</label>
-            <textarea id="c-msg" name="message" class="form-control" required maxlength="3000" placeholder="Tell us about your website idea..." data-en-ph="Tell us about your website idea..." data-sr-ph="Opišite ukratko kakav sajt želite..." aria-describedby="err-message"></textarea>
+            <textarea id="c-msg" name="message" class="form-control" required maxlength="3000" placeholder="Tell us about your website idea and goals..." data-en-ph="Tell us about your website idea and goals..." data-sr-ph="Opišite ukratko kakav sajt želite i koji vam je cilj..." aria-describedby="err-message"></textarea>
             <span id="err-message" class="field-error" aria-live="polite"></span>
           </div>
 
           <div class="consent-row">
             <input id="c-consent" name="consent" type="checkbox" required aria-describedby="err-consent" />
-            <label for="c-consent" data-en-html="I agree to the processing of my inquiry in accordance with the <a href='/privacy'>Privacy Policy</a>." data-sr-html="Saglasan/na sam sa obradom podataka iz upita u skladu sa <a href='/politika-privatnosti'>Politikom privatnosti</a>.">
-              I agree to the processing of my inquiry in accordance with the <a href="./privacy.html">Privacy Policy</a>.
+            <label for="c-consent">
+              <span data-en="I agree to the processing of my inquiry in accordance with the " data-sr="Saglasan/na sam sa obradom podataka iz upita u skladu sa ">I agree to the processing of my inquiry in accordance with the </span><a href="./privacy.html" data-en-href="./privacy.html" data-sr-href="./privacy.html" data-en="Privacy Policy" data-sr="Politikom privatnosti">Privacy Policy</a><span data-en="." data-sr=".">.</span>
             </label>
           </div>
           <span id="err-consent" class="field-error" aria-live="polite"></span>
 
-          <button id="c-submit" type="submit" class="btn btn-gold" style="width: 100%;" data-en="Send Inquiry" data-sr="Pošalji upit">Send Inquiry</button>
+          <button id="c-submit" type="submit" class="btn btn-gold btn-full" data-en="Send Inquiry" data-sr="Pošalji upit">Send Inquiry</button>
 
           <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
         </form>
@@ -556,7 +664,7 @@
           <path d="M62 69 L76 49 L65 16" stroke="#d4af37" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M30 84 L50 42 L70 84" stroke="#d4af37" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-        <span style="font-weight: 700; color: var(--white);">Angel <span style="color: var(--gold-500);">Solutions</span></span>
+        <span class="footer-brand-name">Angel <span>Solutions</span></span>
       </div>
 
       <div>
@@ -568,8 +676,9 @@
         <a href="#about" data-en="About" data-sr="O nama">About</a>
         <a href="#services" data-en="Services" data-sr="Usluge">Services</a>
         <a href="#portfolio" data-en="Portfolio" data-sr="Portfolio">Portfolio</a>
+        <a href="#packages" data-en="Packages" data-sr="Paketi">Packages</a>
         <a href="#contact" data-en="Contact" data-sr="Kontakt">Contact</a>
-        <a href="./privacy.html" data-en="Privacy Policy" data-sr="Politika privatnosti">Privacy Policy</a>
+        <a href="./privacy.html" data-en-href="./privacy.html" data-sr-href="./privacy.html" data-en="Privacy Policy" data-sr="Politika privatnosti">Privacy Policy</a>
         <a href="mailto:mark@angel-solutions.dev">mark@angel-solutions.dev</a>
       </div>
     </div>
@@ -577,23 +686,61 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- FULL-SCREEN INTERACTIVE DEMO PREVIEW MODAL -->
-  <div id="demo-modal" class="demo-modal" role="dialog" aria-modal="true" aria-label="Interactive Portfolio Website Demo">
+  <!-- DECLARATIVE CASE STUDY MODAL (ROYAL DENTAL REDESIGN STUDY — ZERO innerHTML) -->
+  <div id="study-modal" class="demo-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="study-modal-title">
     <div class="demo-bar">
-      <button type="button" id="demo-back-btn" class="demo-back-btn">
+      <button type="button" id="study-back-btn" class="demo-back-btn">
         <span aria-hidden="true">&larr;</span>
-        <span data-en="Back to Angel Solutions" data-sr="Nazad na Angel Solutions">Back to Angel Solutions</span>
+        <span data-en="Back to Portfolio" data-sr="Nazad na portfolio">Back to Portfolio</span>
       </button>
-      <div id="demo-url" class="demo-url">preview.angel-solutions.dev</div>
+      <div class="demo-url" data-en="Case Study — Local Dental Clinic Redesign Concept" data-sr="Studija slučaja — Koncept redizajna stomatološke ordinacije">Case Study — Local Dental Clinic Redesign Concept</div>
       <div class="demo-bar-actions">
-        <button type="button" id="demo-order-btn" class="demo-order-btn">
-          <span data-en="Request Similar Site" data-sr="Zatraži sličan sajt">Request Similar Site</span>
+        <button type="button" id="study-order-btn" class="demo-order-btn">
+          <span data-en="Request Similar Redesign" data-sr="Zatraži sličan redizajn">Request Similar Redesign</span>
           <span aria-hidden="true">&rarr;</span>
         </button>
-        <button type="button" id="demo-close-x" class="demo-close-x" aria-label="Close Preview">&times;</button>
+        <button type="button" id="study-close-x" class="demo-close-x" aria-label="Close Case Study">&times;</button>
       </div>
     </div>
-    <div id="demo-body" class="demo-body"></div>
+    <div class="demo-body">
+      <div class="study-modal-wrap">
+        <div class="study-hero">
+          <span class="study-pill" data-en="Independent Redesign Concept Study" data-sr="Nezavisna konceptna studija redizajna">Independent Redesign Concept Study</span>
+          <h2 id="study-modal-title" data-en="Royal Dental Novi Sad — Conversion &amp; UX Redesign Study" data-sr="Royal Dental Novi Sad — Studija redizajna i korisničkog iskustva">Royal Dental Novi Sad — Conversion &amp; UX Redesign Study</h2>
+          <p data-en="Built as a full-stack architecture and UX redesign concept demonstrating how a local medical practice can turn mobile visitors into scheduled appointments." data-sr="Izrađeno kao kompletna UX i tehnička studija redizajna koja pokazuje kako lokalna ordinacija može pretvoriti posete sa telefona u zakazane preglede.">
+            Built as a full-stack architecture and UX redesign concept demonstrating how a local medical practice can turn mobile visitors into scheduled appointments.
+          </p>
+        </div>
+
+        <div class="study-grid">
+          <div class="study-card">
+            <h3 data-en="1. Mobile-First Patient Flow" data-sr="1. Brz mobilni put do zakazivanja">1. Mobile-First Patient Flow</h3>
+            <p data-en="Replaced buried contact details with tap-to-call buttons, clear clinic hours, Google Maps directions, and an instant appointment booking tab." data-sr="Umesto skrivenih kontakata, ubačeni su klikabilan telefon, jasno radno vreme, Google mapa i direktan tab za zakazivanje termina.">
+              Replaced buried contact details with tap-to-call buttons, clear clinic hours, Google Maps directions, and an instant appointment booking tab.
+            </p>
+          </div>
+          <div class="study-card">
+            <h3 data-en="2. Clean SEO &amp; Accessibility" data-sr="2. Čist lokalni SEO i čitljivost">2. Clean SEO &amp; Accessibility</h3>
+            <p data-en="Fixed broken metadata, structured dental service categories with WCAG AA+ contrast, and prepared Serbian latin-ext typography for fast reading on mobile." data-sr="Ispravljeni neuredni meta opisi, jasno podeljene stomatološke usluge sa WCAG AA+ kontrastom i čitljivom latin-ext tipografijom.">
+              Fixed broken metadata, structured dental service categories with WCAG AA+ contrast, and prepared Serbian latin-ext typography for fast reading on mobile.
+            </p>
+          </div>
+          <div class="study-card">
+            <h3 data-en="3. Hardened FastAPI + SQLite Backend" data-sr="3. Bezbedan FastAPI + SQLite backend">3. Hardened FastAPI + SQLite Backend</h3>
+            <p data-en="Implemented synchronized frontend/backend phone validation, honeypot spam defense, rate limiting, strict CSP headers, and clean inquiry persistence." data-sr="Usklađena frontend/backend validacija telefona, honeypot zaštita od spama, rate limiting, strogi CSP headeri i pouzdano čuvanje upita.">
+              Implemented synchronized frontend/backend phone validation, honeypot spam defense, rate limiting, strict CSP headers, and clean inquiry persistence.
+            </p>
+          </div>
+        </div>
+
+        <div class="study-disclaimer">
+          <strong data-en="Transparency note:" data-sr="Napomena o transparentnosti:">Transparency note:</strong>
+          <span data-en="This project is an independent redesign concept study created to showcase local clinic web architecture and is clearly labeled as a demonstration prototype." data-sr="Ovaj projekat je nezavisna konceptna studija redizajna napravljena kao demonstracija moderne arhitekture za lokalne ordinacije i jasno je označen kao prototip.">
+            This project is an independent redesign concept study created to showcase local clinic web architecture and is clearly labeled as a demonstration prototype.
+          </span>
+        </div>
+      </div>
+    </div>
   </div>
 
   <script type="module" src="./static/js/main.js"></script>

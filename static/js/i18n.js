@@ -1,6 +1,6 @@
 /**
- * Bilingual (EN | SR) manager with URL (?lang=sr|en), localStorage persistence,
- * and dynamic <html lang>, <title>, and <meta name="description"> updates.
+ * Bilingual (SR | EN) manager with URL (?lang=sr|en), localStorage persistence,
+ * browser locale detection, and safe DOM-only text/attribute updates.
  */
 const STORAGE_KEY = 'angel_solutions_lang';
 
@@ -8,11 +8,11 @@ const PAGE_META = {
   home: {
     en: {
       title: 'Angel Solutions | Web Development & Digital Agency',
-      desc: 'Angel Solutions builds fast, mobile-first custom websites, e-commerce stores, landing pages, and web apps in English & Serbian. Reply within 24h.'
+      desc: 'Angel Solutions builds fast, mobile-first custom websites, 3D web studios, landing pages, and web apps in Serbian & English. Reply within 24h.'
     },
     sr: {
       title: 'Angel Solutions | Izrada Sajtova po Meri & Web Agencija',
-      desc: 'Angel Solutions izrađuje brze, responzivne poslovne sajtove, web prodavnice, landing stranice i web aplikacije po meri. Odgovor u roku od 24 sata.'
+      desc: 'Angel Solutions izrađuje brze, mobile-first poslovne sajtove, 3D web studije, landing stranice i web aplikacije po meri. Paketi od 300 €. Odgovor za 24h.'
     }
   },
   privacy: {
@@ -52,6 +52,10 @@ export function resolveInitialLang() {
   } catch (_) {
     // Ignore storage restriction
   }
+  const browserLang = (navigator.language || '').toLowerCase();
+  if (browserLang.startsWith('sr') || browserLang.startsWith('hr') || browserLang.startsWith('bs')) {
+    return 'sr';
+  }
   return 'en';
 }
 
@@ -78,12 +82,12 @@ export function applyLanguage(lang, { persist = true } = {}) {
     el.textContent = el.getAttribute(`data-${next}`);
   });
 
-  document.querySelectorAll('[data-en-html][data-sr-html]').forEach((el) => {
-    el.innerHTML = el.getAttribute(`data-${next}-html`);
-  });
-
   document.querySelectorAll('[data-en-ph][data-sr-ph]').forEach((el) => {
     el.setAttribute('placeholder', el.getAttribute(`data-${next}-ph`));
+  });
+
+  document.querySelectorAll('[data-en-href][data-sr-href]').forEach((el) => {
+    el.setAttribute('href', el.getAttribute(`data-${next}-href`));
   });
 
   if (persist) {
